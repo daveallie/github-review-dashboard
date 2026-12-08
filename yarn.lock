@@ -971,13 +971,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@octokit/openapi-types@npm:^27.0.0":
-  version: 27.0.0
-  resolution: "@octokit/openapi-types@npm:27.0.0"
-  checksum: 10c0/602d1de033da180a2e982cdbd3646bd5b2e16ecf36b9955a0f23e37ae9e6cb086abb48ff2ae6f2de000fce03e8ae9051794611ae4a95a8f5f6fb63276e7b8e31
-  languageName: node
-  linkType: hard
-
 "@octokit/openapi-types@npm:^28.0.0":
   version: 28.0.0
   resolution: "@octokit/openapi-types@npm:28.0.0"
@@ -989,6 +982,13 @@ __metadata:
   version: 29.0.1
   resolution: "@octokit/openapi-types@npm:29.0.1"
   checksum: 10c0/1f1550a7877bb23584396a976d3f3b71c8496a86c135072050ff7ddfc0cd816804373ccc233bafab3a31a0178114e2599846cf54416f32f310712fc05699c5f7
+  languageName: node
+  linkType: hard
+
+"@octokit/openapi-types@npm:^30.0.0":
+  version: 30.0.0
+  resolution: "@octokit/openapi-types@npm:30.0.0"
+  checksum: 10c0/c823b7905ee71830b489d26ec1dafacdf26d13a1464ed3c4f043e401158a0a77271578b61087da4579542ca190a024826bac6374b971b0d883594fd6717e2145
   languageName: node
   linkType: hard
 
@@ -1078,15 +1078,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@octokit/types@npm:^16.0.0":
-  version: 16.0.0
-  resolution: "@octokit/types@npm:16.0.0"
-  dependencies:
-    "@octokit/openapi-types": "npm:^27.0.0"
-  checksum: 10c0/b8d41098ba6fc194d13d641f9441347e3a3b96c0efabac0e14f57319340a2d4d1c8676e4cb37ab3062c5c323c617e790b0126916e9bf7b201b0cced0826f8ae2
-  languageName: node
-  linkType: hard
-
 "@octokit/types@npm:^17.0.0":
   version: 17.0.0
   resolution: "@octokit/types@npm:17.0.0"
@@ -1102,6 +1093,15 @@ __metadata:
   dependencies:
     "@octokit/openapi-types": "npm:^29.0.1"
   checksum: 10c0/d7336d2a4176684820388a6c6cf5bc8249672fad1f81f641c6ac30d2da123c0475fb752d3b16edf7cd3715e8fb01d3765c0e2f7ed724a6fbf7f84a1becd04bb5
+  languageName: node
+  linkType: hard
+
+"@octokit/types@npm:^19.0.0":
+  version: 19.0.0
+  resolution: "@octokit/types@npm:19.0.0"
+  dependencies:
+    "@octokit/openapi-types": "npm:^30.0.0"
+  checksum: 10c0/ba6d9f3f4b2ae413a2d95c720500299d9f16a69f63277cc3a2cf2fffe7b2a3288cf521f30d81cb3943fdd022cd08b68999673a1dc4a93d4fc0b4002b5d03de0a
   languageName: node
   linkType: hard
 
@@ -3421,7 +3421,7 @@ __metadata:
     "@emotion/styled": "npm:^11.14.1"
     "@eslint/compat": "npm:^2.0.5"
     "@eslint/js": "npm:^9.39.4"
-    "@octokit/types": "npm:^16.0.0"
+    "@octokit/types": "npm:^19.0.0"
     "@stylistic/eslint-plugin": "npm:^5.10.0"
     "@total-typescript/ts-reset": "npm:^0.6.1"
     "@types/eslint-plugin-jsx-a11y": "npm:^6.10.1"
